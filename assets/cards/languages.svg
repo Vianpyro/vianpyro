@@ -12,21 +12,21 @@
   <rect width="495" height="3" fill="url(#ac)" clip-path="url(#cl)"/>
   <text x="25" y="35" font-family="sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Top Languages</text>
   <line x1="25" y1="45" x2="470" y2="45" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-  <rect x="25.0" y="52" width="162.9" height="8" fill="#dea584"/>
-  <rect x="187.9" y="52" width="65.7" height="8" fill="#3178c6"/>
-  <rect x="253.6" y="52" width="64.1" height="8" fill="#3572A5"/>
-  <rect x="317.7" y="52" width="52.9" height="8" fill="#555555"/>
-  <rect x="370.6" y="52" width="30.5" height="8" fill="#f1e05a"/>
-  <rect x="401.1" y="52" width="27.8" height="8" fill="#00B4AB"/>
-  <rect x="428.9" y="52" width="21.4" height="8" fill="#663399"/>
-  <rect x="450.2" y="52" width="19.8" height="8" fill="#E22837"/>
-  <circle cx="25" cy="74" r="5" fill="#dea584"/><text x="38" y="79" font-family="sans-serif" font-size="12" fill="#e6edf3">Rust</text><rect x="165" y="68" width="255" height="13" rx="3" fill="#dea584" opacity="0.75"/><text x="468" y="79" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">30.5%</text>
-  <circle cx="25" cy="100" r="5" fill="#3178c6"/><text x="38" y="105" font-family="sans-serif" font-size="12" fill="#e6edf3">TypeScript</text><rect x="165" y="94" width="102" height="13" rx="3" fill="#3178c6" opacity="0.75"/><text x="468" y="105" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">12.3%</text>
-  <circle cx="25" cy="126" r="5" fill="#3572A5"/><text x="38" y="131" font-family="sans-serif" font-size="12" fill="#e6edf3">Python</text><rect x="165" y="120" width="100" height="13" rx="3" fill="#3572A5" opacity="0.75"/><text x="468" y="131" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">12.0%</text>
-  <circle cx="25" cy="152" r="5" fill="#555555"/><text x="38" y="157" font-family="sans-serif" font-size="12" fill="#e6edf3">C</text><rect x="165" y="146" width="82" height="13" rx="3" fill="#555555" opacity="0.75"/><text x="468" y="157" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">9.9%</text>
+  <rect x="25.0" y="52" width="164.7" height="8" fill="#dea584"/>
+  <rect x="189.7" y="52" width="65.6" height="8" fill="#3178c6"/>
+  <rect x="255.2" y="52" width="63.4" height="8" fill="#3572A5"/>
+  <rect x="318.6" y="52" width="52.2" height="8" fill="#555555"/>
+  <rect x="370.9" y="52" width="30.4" height="8" fill="#f1e05a"/>
+  <rect x="401.3" y="52" width="27.7" height="8" fill="#00B4AB"/>
+  <rect x="429.0" y="52" width="21.3" height="8" fill="#663399"/>
+  <rect x="450.3" y="52" width="19.7" height="8" fill="#E22837"/>
+  <circle cx="25" cy="74" r="5" fill="#dea584"/><text x="38" y="79" font-family="sans-serif" font-size="12" fill="#e6edf3">Rust</text><rect x="165" y="68" width="255" height="13" rx="3" fill="#dea584" opacity="0.75"/><text x="468" y="79" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">30.9%</text>
+  <circle cx="25" cy="100" r="5" fill="#3178c6"/><text x="38" y="105" font-family="sans-serif" font-size="12" fill="#e6edf3">TypeScript</text><rect x="165" y="94" width="101" height="13" rx="3" fill="#3178c6" opacity="0.75"/><text x="468" y="105" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">12.3%</text>
+  <circle cx="25" cy="126" r="5" fill="#3572A5"/><text x="38" y="131" font-family="sans-serif" font-size="12" fill="#e6edf3">Python</text><rect x="165" y="120" width="98" height="13" rx="3" fill="#3572A5" opacity="0.75"/><text x="468" y="131" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">11.9%</text>
+  <circle cx="25" cy="152" r="5" fill="#555555"/><text x="38" y="157" font-family="sans-serif" font-size="12" fill="#e6edf3">C</text><rect x="165" y="146" width="80" height="13" rx="3" fill="#555555" opacity="0.75"/><text x="468" y="157" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">9.8%</text>
   <circle cx="25" cy="178" r="5" fill="#f1e05a"/><text x="38" y="183" font-family="sans-serif" font-size="12" fill="#e6edf3">JavaScript</text><rect x="165" y="172" width="47" height="13" rx="3" fill="#f1e05a" opacity="0.75"/><text x="468" y="183" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">5.7%</text>
-  <circle cx="25" cy="204" r="5" fill="#00B4AB"/><text x="38" y="209" font-family="sans-serif" font-size="12" fill="#e6edf3">Dart</text><rect x="165" y="198" width="43" height="13" rx="3" fill="#00B4AB" opacity="0.75"/><text x="468" y="209" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">5.2%</text>
+  <circle cx="25" cy="204" r="5" fill="#00B4AB"/><text x="38" y="209" font-family="sans-serif" font-size="12" fill="#e6edf3">Dart</text><rect x="165" y="198" width="42" height="13" rx="3" fill="#00B4AB" opacity="0.75"/><text x="468" y="209" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">5.2%</text>
   <circle cx="25" cy="230" r="5" fill="#663399"/><text x="38" y="235" font-family="sans-serif" font-size="12" fill="#e6edf3">CSS</text><rect x="165" y="224" width="33" height="13" rx="3" fill="#663399" opacity="0.75"/><text x="468" y="235" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">4.0%</text>
   <circle cx="25" cy="256" r="5" fill="#E22837"/><text x="38" y="261" font-family="sans-serif" font-size="12" fill="#e6edf3">mcfunction</text><rect x="165" y="250" width="30" height="13" rx="3" fill="#E22837" opacity="0.75"/><text x="468" y="261" font-family="monospace" font-size="11" fill="#7d8590" text-anchor="end">3.7%</text>
-  <text x="25" y="288" font-family="sans-serif" font-size="10" fill="rgba(125,133,144,0.35)">Updated 2026-12-06</text>
+  <text x="25" y="288" font-family="sans-serif" font-size="10" fill="rgba(125,133,144,0.35)">Updated 2026-12-07</text>
 </svg>
